@@ -1,0 +1,14 @@
+# Python otomatik oluşan dosyalar
+__pycache__/
+*.pyc
+
+# Sanal ortam klasörü (Eğer kurarsan)
+venv/
+.venv/
+
+# Ses motorunun oluşturduğu MP3 önbellek klasörü
+voice_cache/
+
+# Yanlışlıkla eklenebilecek lokal ayar veya anahtar dosyaları
+.env
+*.secret
